@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>XV Años Renata Julieta</title>
+
+<style>
+
+body{
+margin:0;
+font-family: 'Georgia', serif;
+background:linear-gradient(#1b1f4a,#7a6ccf);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+.sobre{
+width:300px;
+margin:80px auto;
+cursor:pointer;
+transition:1s;
+}
+
+.sobre img{
+width:100%;
+}
+
+.invitacion{
+display:none;
+padding:20px;
+}
+
+h1{
+font-size:40px;
+margin-top:20px;
+}
+
+.texto{
+max-width:700px;
+margin:auto;
+font-size:18px;
+line-height:1.6;
+}
+
+.foto{
+width:250px;
+border-radius:20px;
+margin:20px;
+box-shadow:0 0 20px rgba(255,255,255,.4);
+}
+
+.flores{
+width:200px;
+margin:10px;
+}
+
+.boton{
+display:inline-block;
+padding:12px 25px;
+margin:10px;
+background:#c8b6ff;
+color:black;
+border-radius:20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.countdown{
+font-size:28px;
+margin:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="sobre" onclick="abrirInvitacion()">
+<img src="https://i.imgur.com/Zk7dK8s.png">
+<h2>Haz clic para abrir la invitación</h2>
+</div>
+
+<div class="invitacion" id="inv">
+
+<h1>Mis XV Años</h1>
+
+<h2>Renata Julieta Nieto</h2>
+
+<img class="foto" src="IMG_QUIENCE.jpg">
+
+<div class="texto">
+
+<p>
+En esta noche azul, puedo tocar las estrellas con mis manos,  
+puedo pedírselas prestadas al cielo y entregarlas una por una  
+a
